@@ -1,0 +1,31 @@
+# Keil MDK
+*.uvguix.*
+*.uvoptx
+*.uvprojx.bak
+*.bak
+*.dep
+*.o
+*.d
+*.crf
+*.axf
+*.lnp
+*.map
+*.lst
+*.build_log.htm
+Objects/
+Listings/
+DebugConfig/
+RTE/
+Output/
+EventRecorderStub.scvd
+
+# 临时文件
+*.tmp
+*.log
+
+# 串口日志与反汇编临时输出
+tools/logs/
+firmware/Keil/dis.txt
+~$*
+.DS_Store
+Thumbs.db
